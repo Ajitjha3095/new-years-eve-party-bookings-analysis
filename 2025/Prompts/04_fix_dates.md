@@ -1,7 +1,5 @@
 # Prompt 04 | Fix booking_date and venue_id
 
-**Notebook:** [`02_Data_Cleaning.ipynb`](../Note_book/02_Data_Cleaning.ipynb)
-
 ## 💬 Prompt
 
 ```text

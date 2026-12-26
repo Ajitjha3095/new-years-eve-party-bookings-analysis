@@ -1,7 +1,5 @@
 # Prompt 08 | Add helper columns, join venues, keep only what the dashboard needs
 
-**Notebook:** [`02_Data_Cleaning.ipynb`](../Note_book/02_Data_Cleaning.ipynb)
-
 ## 💬 Prompt
 
 ```text

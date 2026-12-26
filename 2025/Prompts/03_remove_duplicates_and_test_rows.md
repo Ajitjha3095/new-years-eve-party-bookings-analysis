@@ -1,7 +1,5 @@
 # Prompt 03 | Remove duplicates and test rows
 
-**Notebook:** [`02_Data_Cleaning.ipynb`](../Note_book/02_Data_Cleaning.ipynb)
-
 ## 💬 Prompt
 
 ```text

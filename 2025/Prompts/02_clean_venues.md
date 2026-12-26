@@ -1,11 +1,9 @@
 # Prompt 02 | Clean the venues file
 
-**Notebook:** [`02_Data_Cleaning.ipynb`](../Note_book/02_Data_Cleaning.ipynb)
-
 ## 💬 Prompt
 
 ```text
-ok i ran it, thanks. i'm doing the cleaning in a new notebook, so start by loading both files again the same way (as text, from ../data/raw/, names bookings and venues).
+thanks, that helps. now let's clean, one problem at a time. keep reading everything as text, same names bookings and venues.
 
 i checked the venues file first. this is what i found:
 - 6 duplicate rows (126 rows but only 120 unique venue_id)

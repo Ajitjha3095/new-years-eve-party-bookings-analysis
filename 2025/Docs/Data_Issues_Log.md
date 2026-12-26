@@ -1,7 +1,7 @@
 # Data Issues Log | New Year's Eve Party Bookings 2025
 
-Every problem found in the raw data, and how it was fixed in Python (pandas).
-Notebooks: [`01_Data_Understanding.ipynb`](../Note_book/01_Data_Understanding.ipynb) → [`02_Data_Cleaning.ipynb`](../Note_book/02_Data_Cleaning.ipynb) · AI prompts: [`Prompts/`](../Prompts/README.md)
+Every problem found in the raw data, and how it was fixed (Python / pandas, via AI prompts).
+Cleaned with an AI assistant, one problem per prompt: [`Prompts/`](../Prompts/README.md)
 
 **Raw:** 5,724 bookings × 13 columns · 126 venues × 4 columns
 **Clean:** one file `nye_party_bookings_clean.csv` · 5,600 rows × 15 columns (venue details joined in, only what the one-page dashboard needs)

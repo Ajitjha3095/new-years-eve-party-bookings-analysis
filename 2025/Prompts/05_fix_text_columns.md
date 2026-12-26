@@ -1,7 +1,5 @@
 # Prompt 05 | Standardise the text columns
 
-**Notebook:** [`02_Data_Cleaning.ipynb`](../Note_book/02_Data_Cleaning.ipynb)
-
 ## 💬 Prompt
 
 ```text
