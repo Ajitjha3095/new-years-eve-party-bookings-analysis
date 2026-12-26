@@ -124,7 +124,7 @@ A ticketing company, **"PartyPass India"**, sells New Year's Eve passes for 120 
 
 **Tableau**
 
-![Tableau Dashboard](2025/Screenshots/tableau_dashboard_2025.JPG)
+![Tableau Dashboard](2025/Screenshots/tableau_dashboard.JPG)
 
 **Looker Studio**
 
@@ -416,7 +416,7 @@ new-years-eve-party-bookings-analysis/
 │   └── Screenshots/
 │       ├── looker_dashboard_2025.JPG
 │       ├── powerbi_dashboard_2025.JPG
-│       └── tableau_dashboard_2025.JPG
+│       └── tableau_dashboard.JPG
 ├── LICENSE                                       # MIT License
 └── README.md                                     # Project documentation (this file)
 ```
